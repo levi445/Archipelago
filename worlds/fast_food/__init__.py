@@ -9,11 +9,17 @@ from worlds.fast_food.Locations import (
 )
 from worlds.fast_food.Options import FastFoodOptions
 from worlds.fast_food.Rules import set_completion_rules
-from worlds.LauncherComponents import Component, components, Type
+from worlds.LauncherComponents import Component, components, Type, launch as launch_component
+
+
+def launch_client(*args: str) -> None:
+    from .Client import launch
+    launch_component(launch, name="FastFoodClient", args=args)
+
 
 components.append(Component(
     "Fast Foodipelago Client",
-    script_name="FastFoodClient",
+    func=launch_client,
     component_type=Type.CLIENT,
     game_name="Fast Foodipelago",
     description="Manual client for tracking Fast Foodipelago progress.",

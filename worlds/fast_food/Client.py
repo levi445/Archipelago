@@ -3,14 +3,11 @@ import asyncio
 from collections import deque
 from typing import Dict, List, Optional, Set
 
-import ModuleUpdate
-ModuleUpdate.update()
-
 import Utils
 from NetUtils import ClientStatus
 from CommonClient import (
     CommonContext, server_loop, gui_enabled,
-    ClientCommandProcessor, logger, get_base_parser,
+    ClientCommandProcessor, logger, get_base_parser, handle_url_arg,
 )
 from Utils import async_start
 
@@ -224,7 +221,7 @@ class FastFoodContext(CommonContext):
         self.ui_task = asyncio.create_task(self.ui.async_run(), name="UI")
 
 
-def main() -> None:
+def launch(*launch_args: str) -> None:
     Utils.init_logging("FastFoodClient", exception_logger="Client")
 
     async def _main(args):
@@ -239,10 +236,8 @@ def main() -> None:
     import colorama
     colorama.just_fix_windows_console()
     parser = get_base_parser(description="Fast Foodipelago Client")
-    args, _ = parser.parse_known_args()
+    parser.add_argument("url", nargs="?", help="Archipelago connection url")
+    args = handle_url_arg(parser.parse_args(launch_args), parser)
     asyncio.run(_main(args))
     colorama.deinit()
 
-
-if __name__ == "__main__":
-    main()

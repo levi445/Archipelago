@@ -11,13 +11,13 @@ to other players in the multiworld.
 ## Requirements
 
 - [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest) (official installer is fine)
-- `fast_foodipelago.apworld` and `FastFoodClient.py` from the [Fast Foodipelago release](https://github.com/levi445/fast-foodipelago/releases/latest)
+- `fast_foodipelago.apworld` from the [Fast Foodipelago release](https://github.com/levi445/fast-foodipelago/releases/latest)
 
 ## Installation
 
 1. Open the Archipelago Launcher.
 2. Click **Install APWorld** and select `fast_foodipelago.apworld`.
-3. Drop `FastFoodClient.py` into your Archipelago install folder (the same folder as `ArchipelagoLauncher.exe`, typically `C:\ProgramData\Archipelago`).
+3. Restart the Launcher if prompted.
 
 The **Fast Foodipelago Client** button will then appear in the Archipelago Launcher.
 
@@ -38,7 +38,7 @@ Download the template YAML from the release and adjust options to taste:
 
 ## Playing
 
-1. After the multiworld is generated, open the **Fast Foodipelago Client** from the Archipelago Launcher, or run `python FastFoodClient.py` directly.
+1. After the multiworld is generated, open the **Fast Foodipelago Client** from the Archipelago Launcher.
 2. Connect to the server: `/connect <host>:<port>` then enter your slot name when prompted.
 3. Run `/tracker` to see your available items and their numbers.
 4. Go to the restaurant, order the item, eat it IRL, then run `/eat <number>` to check it off.
