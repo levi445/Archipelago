@@ -11,7 +11,7 @@ to other players in the multiworld.
 ## Requirements
 
 - [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest) (official installer is fine)
-- `fast_foodipelago.apworld` from the [Fast Foodipelago release](https://github.com/levi445/fast-foodipelago/releases/latest)
+- `fast_foodipelago.apworld` from the [Fast Foodipelago release](https://github.com/levi445/Archipelago/releases/latest)
 
 ## Installation
 
